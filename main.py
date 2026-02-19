@@ -62,3 +62,4 @@ async def upload_file(
         "totalValue": round(total_value, 1),
         "categoryCounts": category_counts
     }
+    #
